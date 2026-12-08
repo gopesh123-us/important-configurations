@@ -1,7 +1,0 @@
-git fetch --all --prune
-git status --short --branch
-git log --oneline --all --graph --decorate
-git branch -avv
-git switch main
-git merge --ff-only origin/main
-git status --short --branch 
