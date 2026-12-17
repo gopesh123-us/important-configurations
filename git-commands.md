@@ -22,12 +22,14 @@
 | git status -sb -uall | Show at file-level every single untracked file |
 
 # Git inspection toolkit
-Overall state	git status -sb -uall \
-Commit history	git log --oneline \
-HEAD snapshot	git ls-tree -r --name-only HEAD \
-Index contents	git ls-files \
-Working directory contents	ls \
-Working directory vs. index	git diff \
-Index vs. HEAD	git diff --cached \
-History of HEAD movements	git reflog \
-Current commit hash	git rev-parse HEAD
+| What I want to inspect | Command |
+|:---|:---|
+|Overall state |	git status -sb -uall |
+|Commit history |	git log --oneline |
+|HEAD snapshot |	git ls-tree -r --name-only HEAD |
+|Index contents |	git ls-files |
+|Working directory contents |	ls |
+| Working directory vs. index	| git diff |
+| Index vs. HEAD	| git diff --cached |
+| History of HEAD movements	|git reflog |
+| Current commit hash | git rev-parse HEAD |
