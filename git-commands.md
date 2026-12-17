@@ -5,6 +5,8 @@
 5. git switch main
 6. git merge --ff-only origin/main
 7. git status --short --branch
+8. git status -sb -uall
+
 
 
 # What each command tells you
@@ -17,3 +19,4 @@
 | git switch main	| How do I move to my local main branch? |
 | git merge --ff-only origin/main	| Can I safely fast-forward my local main? |
 | git status -sb	| Am I now synchronized? |
+| git git status -sb -uall | Show at file-level every single untracked file |
